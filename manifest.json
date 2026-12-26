@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Two tanks, one hill. Set your angle and power, read the wind and fire. Damage earns cash for bigger weapons, and the computer is shopping too.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
